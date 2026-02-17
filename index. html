@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayena Olive | L'excellence du terroir marocain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1541014131533-33316647906d?q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <nav class="flex justify-between items-center p-6 bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="text-2xl font-bold tracking-tighter text-olive-800">ZAYENA <span class="text-green-700">OLIVE</span></div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#produit" class="hover:text-green-700 transition">Le Produit</a>
+            <a href="#valeurs" class="hover:text-green-700 transition">Nos Valeurs</a>
+            <a href="#contact" class="bg-green-800 text-white px-5 py-2 rounded-full hover:bg-green-700 transition">Commander</a>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl mb-6">L'olive comme promesse, Zayena en tendresse</h1>
+            <p class="text-lg md:text-xl mb-8 font-light">Une fusion gastronomique entre l'olive marocaine, le safran noble et le thym de l'Atlas.</p>
+            <a href="#produit" class="border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-black transition uppercase tracking-widest text-sm">Découvrir l'expérience</a>
+        </div>
+    </header>
+
+    <section id="produit" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-green-700 font-semibold tracking-widest uppercase text-sm">Gastronomie Fine</span>
+                <h2 class="text-4xl mt-2 mb-6">Une Pâte à Tartiner 100% Naturelle</h2>
+                <p class="text-stone-600 leading-relaxed mb-6">
+                    Fini les conservateurs. Zayena Olive répond au besoin de manger sain sans sacrifier le goût. Nos olives sont sélectionnées avec soin pour une texture onctueuse et un goût authentique.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center"><i class="fas fa-check-circle text-green-600 mr-3"></i> Ingrédients Nobles (Safran, Thym Atlas)</li>
+                    <li class="flex items-center"><i class="fas fa-check-circle text-green-600 mr-3"></i> Packaging Éco-responsable</li>
+                    <li class="flex items-center"><i class="fas fa-check-circle text-green-600 mr-3"></i> Prix Premium : 30 DH</li>
+                </ul>
+            </div>
+            <div class="bg-stone-200 aspect-square rounded-2xl overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1521405900501-447881023797?q=80&w=1974" alt="Zayena Olive Pot" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="valeurs" class="bg-green-900 text-white py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl mb-16">Pourquoi choisir Zayena ?</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-6 border border-green-700 rounded-xl">
+                    <i class="fas fa-leaf text-3xl mb-4 text-green-400"></i>
+                    <h3 class="text-xl font-bold mb-2">Terroir Marocain</h3>
+                    <p class="text-green-100 text-sm">Valorisation des produits locaux et savoir
